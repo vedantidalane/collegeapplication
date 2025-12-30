@@ -1,0 +1,126 @@
+/* Bootstrap Overrides & Custom Theme */
+:root {
+  --bs-primary: #101828; /* Deep Blue */
+  --bs-warning: #F7931E; /* Energetic Orange */
+  --bs-primary-rgb: 16, 24, 40;
+  --bs-warning-rgb: 247, 147, 30;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--bs-primary);
+  background-color: #f8f9fa;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+/* Custom Utilities */
+.object-fit-cover {
+  object-fit: cover;
+}
+
+/* Hover Effects */
+.hover-shadow:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1rem 3rem rgba(16, 24, 40, 0.15)!important;
+}
+
+.hover-scale:hover {
+  transform: scale(1.1);
+}
+
+.hover-text-warning:hover {
+  color: #F7931E !important;
+}
+
+.hover-bg-light:hover {
+  background-color: #ffffff;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+/* Transitions */
+.transition-all {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Buttons */
+.btn {
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  padding: 0.6rem 1.5rem;
+  border-radius: 8px;
+}
+
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  box-shadow: 0 4px 6px rgba(16, 24, 40, 0.1);
+}
+
+.btn-primary:active,
+.btn-primary:focus,
+.btn-primary:hover {
+  background-color: #1D2939;
+  border-color: #1D2939;
+  box-shadow: 0 6px 12px rgba(16, 24, 40, 0.15);
+}
+
+.btn-outline-primary {
+  color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  border-width: 2px;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--bs-primary);
+  color: white;
+}
+
+/* Typography & Colors */
+.text-warning {
+  color: #F7931E !important;
+}
+
+.bg-warning {
+  background-color: #F7931E !important;
+}
+
+.border-warning {
+  border-color: #F7931E !important;
+}
+
+.display-6, .display-4 {
+  letter-spacing: -0.02em;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* Sections */
+section {
+  position: relative;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
